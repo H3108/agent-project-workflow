@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Project Workflow"
+  short_description: "Plan, execute, audit, and verify bounded project changes"
+  default_prompt: "Use $agent-project-workflow to inspect the project context, plan the requested change, execute within the change budget, and verify the result."
